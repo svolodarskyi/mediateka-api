@@ -1,0 +1,3 @@
+- todo: API documentation: OpenAPI description in `docs/openapi.yaml` plus a Swagger UI page, updated together with the code whenever an endpoint changes
+- todo: sort the media list by rating
+- todo: filter the media list by type
